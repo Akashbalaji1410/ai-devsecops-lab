@@ -1,0 +1,74 @@
+{
+  "synthetic_data": true,
+  "environment": "aws-network-insecure",
+  "region": "ap-south-1",
+  "security_groups": [
+    {
+      "id": "sg-demo-web",
+      "name": "demo-web-security-group",
+      "is_default": false,
+      "inbound_rules": [
+        {
+          "protocol": "tcp",
+          "from_port": 22,
+          "to_port": 22,
+          "cidr": "0.0.0.0/0"
+        },
+        {
+          "protocol": "tcp",
+          "from_port": 3389,
+          "to_port": 3389,
+          "cidr": "::/0"
+        },
+        {
+          "protocol": "-1",
+          "from_port": null,
+          "to_port": null,
+          "cidr": "0.0.0.0/0"
+        }
+      ],
+      "outbound_rules": [
+        {
+          "protocol": "-1",
+          "cidr": "0.0.0.0/0"
+        }
+      ]
+    },
+    {
+      "id": "sg-demo-default",
+      "name": "default",
+      "is_default": true,
+      "inbound_rules": [
+        {
+          "protocol": "tcp",
+          "from_port": 8080,
+          "to_port": 8080,
+          "cidr": "10.0.0.0/16"
+        }
+      ],
+      "outbound_rules": []
+    }
+  ],
+  "ec2_instances": [
+    {
+      "id": "i-demo-web",
+      "name": "demo-public-server",
+      "public_ip": "203.0.113.10",
+      "imds_http_tokens": "optional",
+      "ebs_volumes": [
+        {
+          "id": "vol-demo-001",
+          "encrypted": false
+        }
+      ]
+    }
+  ],
+  "vpcs": [
+    {
+      "id": "vpc-demo-001",
+      "flow_logs_enabled": false,
+      "segmentation_review_passed": false
+    }
+  ],
+  "assessment_type": "network"
+}

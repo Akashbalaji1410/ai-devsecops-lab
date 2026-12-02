@@ -1,0 +1,2 @@
+# Demonstration manifest for dependency scanning; do not install these pins.
+requests==2.19.1

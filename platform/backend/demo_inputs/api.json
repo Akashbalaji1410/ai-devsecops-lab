@@ -1,0 +1,1 @@
+{"synthetic_data":true,"assessment_type":"api","requests":[{"method":"GET","path":"/documents/doc-bob","token":"alice-token","expected_status":403},{"method":"GET","path":"/documents/doc-alice","token":"alice-token","expected_status":200}]}

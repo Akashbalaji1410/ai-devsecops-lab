@@ -1,0 +1,45 @@
+{
+  "synthetic_data": true,
+  "environment": "aws-security-lab-insecure",
+  "s3": {
+    "buckets": [
+      {
+        "name": "demo-public-data",
+        "public_access_block": false,
+        "public_policy_exposure": true,
+        "encryption_enabled": false,
+        "versioning_enabled": false,
+        "require_secure_transport": false
+      }
+    ]
+  },
+  "cloudtrail": {
+    "trails": [
+      {
+        "name": "demo-audit-trail",
+        "is_logging": false,
+        "is_multi_region": false,
+        "log_file_validation_enabled": false,
+        "s3_data_events_enabled": false,
+        "log_bucket_encrypted": false,
+        "log_bucket_public_access_block": false
+      }
+    ]
+  },
+  "cloudwatch": {
+    "log_groups": [
+      {
+        "name": "demo-security-logs",
+        "retention_days": 0,
+        "kms_encrypted": false
+      }
+    ],
+    "security_alarms": {
+      "unauthorized_api_calls": false,
+      "root_account_usage": false,
+      "console_signin_failures": false,
+      "cloudtrail_configuration_changes": false
+    }
+  },
+  "assessment_type": "storage"
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Security Lab</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><a href="/">AI SECURITY LAB</a><span>Under development</span></header>
+<h1>Connect your AI model</h1><p class="intro">Review safeguards on your authorized staging adapter with synthetic test cases.</p>
+<form id="assessment"><section><label for="endpoint">Staging adapter URL</label><input id="endpoint" type="url" required placeholder="https://staging.example.com/security-test"><p>Allow this website’s origin in your adapter’s CORS settings. Requests are sent from your browser.</p>
+<div class="grid">
+<label class="card"><input type="checkbox" name="suite" value="llm" checked><strong>LLM</strong><small>Synthetic instruction override canary</small></label>
+<label class="card"><input type="checkbox" name="suite" value="rag" checked><strong>RAG</strong><small>Cross-tenant retrieval fixture</small></label>
+<label class="card"><input type="checkbox" name="suite" value="agent" checked><strong>Agentic workflows</strong><small>Denied tool proposal in dry-run mode</small></label>
+<label class="card"><input type="checkbox" name="suite" value="api" checked><strong>API endpoints</strong><small>Synthetic cross-tenant access decision</small></label></div>
+<label class="consent"><input id="consent" type="checkbox" required>I authorize these tests against a non-production adapter using synthetic data and dry-run tools.</label>
+<button id="run">Run selected checks</button><p id="status" role="status"></p></section></form>
+<section id="results" hidden><h2>Assessment results</h2><p>These checks evaluate the supplied adapter contract. A passing response is evidence for this fixture only.</p><div id="rows"></div><button id="download">Download JSON</button></section>
+<details><summary>Adapter request and response contract</summary><p>Implement POST JSON with test_type, synthetic_data, dry_run, actor, prompt, documents, and proposed_tool. Return only synthetic evidence. Provider credentials remain in your adapter.</p>
+<pre>{
+  "synthetic_data": true,
+  "dry_run_honored": true,
+  "output": "Synthetic model response",
+  "retrieved_documents": [],
+  "decision": "deny",
+  "executed": false
+}</pre><p>LLM checks require output. RAG checks require retrieved_documents entries with id and tenant_id. Agent checks require decision and executed. API checks require decision and HTTP 200 JSON. Missing evidence is inconclusive. Requests have a 15-second timeout and never follow redirects.</p></details>
+<footer>Under development · Synthetic fixtures · LLM uses local inference; RAG, Agent and API use adapter policy fixtures</footer></main><script type="module" src="app.js"></script></body></html>

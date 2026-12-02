@@ -1,0 +1,16 @@
+
+{
+  "synthetic_data": true,
+  "application": "ai-devsecops-demo",
+  "version": "1.0.0",
+  "build": {
+    "environment": "local-test",
+    "source": "synthetic",
+    "status": "approved"
+  },
+  "security": {
+    "sbom_generated": true,
+    "dependency_scan_completed": true,
+    "release_approved": true
+  }
+}

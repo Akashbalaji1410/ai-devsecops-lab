@@ -1,0 +1,36 @@
+/* Global sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+:root {
+  --color-background: #090d11;
+  --color-surface: #111a20;
+  --color-text: #f2f7f7;
+  --color-muted: #a7b4bb;
+  --color-accent: #53e5c2;
+
+  --space-small: 8px;
+  --space-medium: 16px;
+  --space-large: 32px;
+
+  --radius-card: 16px;
+}
+/* Smooth navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default browser spacing */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Let our portfolio control the page width */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

@@ -1,0 +1,1 @@
+"""Isolated security scanner worker."""
