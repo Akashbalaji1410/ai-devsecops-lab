@@ -1,0 +1,37 @@
+{
+  "environment": "synthetic-insecure",
+  "synthetic_data": true,
+  "iam": [
+    {
+      "name": "demo-admin-role",
+      "actions": [
+        "*"
+      ],
+      "resources": [
+        "*"
+      ]
+    }
+  ],
+  "s3": [
+    {
+      "name": "synthetic-example-bucket",
+      "public_access": true,
+      "encryption_enabled": false
+    }
+  ],
+  "security_groups": [
+    {
+      "name": "demo-ssh-sg",
+      "ingress": [
+        {
+          "port": 22,
+          "cidr": "0.0.0.0/0"
+        }
+      ]
+    }
+  ],
+  "logging": {
+    "cloudtrail_enabled": false
+  },
+  "assessment_type": "aws"
+}

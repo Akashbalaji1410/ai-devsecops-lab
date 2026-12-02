@@ -8,3 +8,12 @@ __pycache__/
 
 # Local signing and verification artifacts
 supply-chain-lab/artifact-integrity/results/
+# Platform build artifacts and local configuration
+node_modules/
+dist/
+.vercel/
+.env.*
+!.env.example
+!.env.production.example
+*.pem
+*.key

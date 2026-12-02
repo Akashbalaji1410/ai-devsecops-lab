@@ -1,0 +1,49 @@
+{
+  "synthetic_data": true,
+  "environment": "aws-encryption-insecure",
+  "region": "ap-south-1",
+  "kms_keys": [
+    {
+      "id": "key-demo-001",
+      "enabled": false,
+      "rotation_required": true,
+      "rotation_enabled": false,
+      "public_key_policy": true
+    }
+  ],
+  "s3_buckets": [
+    {
+      "name": "demo-sensitive-bucket",
+      "customer_managed_kms_required": true,
+      "customer_managed_kms_enabled": false,
+      "require_secure_transport": false
+    }
+  ],
+  "ebs_volumes": [
+    {
+      "id": "vol-demo-001",
+      "encrypted": false
+    }
+  ],
+  "rds_instances": [
+    {
+      "id": "db-demo-001",
+      "storage_encrypted": false,
+      "publicly_accessible": true
+    }
+  ],
+  "cloudtrail_trails": [
+    {
+      "name": "demo-audit-trail",
+      "customer_managed_kms_required": true,
+      "customer_managed_kms_enabled": false,
+      "log_file_validation_enabled": false
+    }
+  ],
+  "account_security": {
+    "root_mfa_enabled": false,
+    "password_policy_required": true,
+    "password_policy_compliant": false
+  },
+  "assessment_type": "encryption"
+}

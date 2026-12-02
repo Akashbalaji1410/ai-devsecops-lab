@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="910" viewBox="0 0 1200 910" role="img" aria-label="AI DevSecOps assessment architecture"><defs><radialGradient id="glow" cx="85%" cy="0%" r="70%"><stop stop-color="#e5482b" stop-opacity=".18"/><stop offset="1" stop-color="#e5482b" stop-opacity="0"/></radialGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ff9a61" stroke-opacity=".045" fill="none"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ff9a61"/></marker></defs><rect width="1200" height="910" rx="22" fill="#0b0f19"/><rect width="1200" height="910" rx="22" fill="url(#glow)"/><rect width="1200" height="910" rx="22" fill="url(#grid)"/><g font-family="Segoe UI, sans-serif"><text x="40" y="55" fill="#f3f5fa" font-size="34" font-weight="700">AI DevSecOps assessment architecture</text>
+<text x="40" y="88" fill="#a3acc2" font-size="17" font-weight="400">Repository authorization, isolated scanner execution, signed reporting, and a separate AI staging path</text>
+<text x="40" y="132" fill="#ff9a61" font-size="16" font-weight="700">CONNECTED GITHUB REPOSITORY SCAN</text>
+<rect x="40" y="156" width="243" height="112" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="56" y="185" fill="#f3f5fa" font-size="19" font-weight="700">React portfolio</text>
+<text x="56" y="212" fill="#a3acc2" font-size="15" font-weight="400">Connect GitHub</text>
+<text x="56" y="234" fill="#a3acc2" font-size="15" font-weight="400">Select repo and scanners</text>
+<rect x="322" y="156" width="254" height="112" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="338" y="185" fill="#f3f5fa" font-size="19" font-weight="700">Vercel Firewall</text>
+<text x="338" y="212" fill="#a3acc2" font-size="15" font-weight="400">Production per-IP limits</text>
+<text x="338" y="234" fill="#a3acc2" font-size="15" font-weight="400">Assessment and report routes</text>
+<rect x="615" y="156" width="250" height="112" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="631" y="185" fill="#f3f5fa" font-size="19" font-weight="700">FastAPI gateway</text>
+<text x="631" y="212" fill="#a3acc2" font-size="15" font-weight="400">Check GitHub session</text>
+<text x="631" y="234" fill="#a3acc2" font-size="15" font-weight="400">Authorize selected repository</text>
+<rect x="904" y="156" width="256" height="112" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="920" y="185" fill="#f3f5fa" font-size="19" font-weight="700">GitHub API</text>
+<text x="920" y="212" fill="#a3acc2" font-size="15" font-weight="400">Read authorized files</text>
+<text x="920" y="234" fill="#a3acc2" font-size="15" font-weight="400">Up to 12 per snapshot</text>
+<path d="M283 210L312 210" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M576 210L605 210" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M865 210L894 210" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="40" y="322" width="243" height="111" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="56" y="351" fill="#f3f5fa" font-size="19" font-weight="700">Redis quota</text>
+<text x="56" y="378" fill="#a3acc2" font-size="15" font-weight="400">Count batches per account</text>
+<text x="56" y="400" fill="#a3acc2" font-size="15" font-weight="400">Up to 3 engines per batch</text>
+<rect x="322" y="322" width="254" height="111" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="338" y="351" fill="#f3f5fa" font-size="19" font-weight="700">Worker tunnel</text>
+<text x="338" y="378" fill="#a3acc2" font-size="15" font-weight="400">HTTPS transport</text>
+<text x="338" y="400" fill="#a3acc2" font-size="15" font-weight="400">No outbound redirects</text>
+<rect x="615" y="322" width="250" height="111" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="631" y="351" fill="#f3f5fa" font-size="19" font-weight="700">Isolated FastAPI worker</text>
+<text x="631" y="378" fill="#a3acc2" font-size="15" font-weight="400">Verify signature and time</text>
+<text x="631" y="400" fill="#a3acc2" font-size="15" font-weight="400">Run selected tools</text>
+<rect x="904" y="322" width="256" height="111" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="920" y="351" fill="#f3f5fa" font-size="19" font-weight="700">Normalized results</text>
+<text x="920" y="378" fill="#a3acc2" font-size="15" font-weight="400">Statuses and findings</text>
+<text x="920" y="400" fill="#a3acc2" font-size="15" font-weight="400">FastAPI signs each batch</text>
+<path d="M740 268V288H162V312 M449 288V312" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M576 376L605 376" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M865 376L894 376" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="40" y="474" fill="#ff9a61" font-size="16" font-weight="700">WORKER ENGINES</text>
+<rect x="40" y="496" width="177" height="79" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="56" y="525" fill="#f3f5fa" font-size="19" font-weight="700">Gitleaks</text>
+<text x="56" y="552" fill="#a3acc2" font-size="15" font-weight="400">Secret exposure</text>
+<rect x="227" y="496" width="177" height="79" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="243" y="525" fill="#f3f5fa" font-size="19" font-weight="700">Trivy</text>
+<text x="243" y="552" fill="#a3acc2" font-size="15" font-weight="400">Dependencies / IaC</text>
+<rect x="414" y="496" width="177" height="79" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="430" y="525" fill="#f3f5fa" font-size="19" font-weight="700">Bandit</text>
+<text x="430" y="552" fill="#a3acc2" font-size="15" font-weight="400">Python analysis</text>
+<rect x="601" y="496" width="177" height="79" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="617" y="525" fill="#f3f5fa" font-size="19" font-weight="700">Grype</text>
+<text x="617" y="552" fill="#a3acc2" font-size="15" font-weight="400">Package advisories</text>
+<rect x="788" y="496" width="177" height="79" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="804" y="525" fill="#f3f5fa" font-size="19" font-weight="700">actionlint</text>
+<text x="804" y="552" fill="#a3acc2" font-size="15" font-weight="400">Workflow linting</text>
+<rect x="975" y="496" width="177" height="79" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="991" y="525" fill="#f3f5fa" font-size="19" font-weight="700">Syft</text>
+<text x="991" y="552" fill="#a3acc2" font-size="15" font-weight="400">SBOM inventory</text>
+<rect x="40" y="609" width="1120" height="96" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="56" y="638" fill="#f3f5fa" font-size="19" font-weight="700">Executive PDF export</text>
+<text x="56" y="665" fill="#a3acc2" font-size="15" font-weight="400">Browser submits signed batches; FastAPI checks the account, batch signature and expiry, and current repository access.</text>
+<text x="56" y="687" fill="#a3acc2" font-size="15" font-weight="400">The report shows scanner outcomes and findings from the bounded snapshot.</text>
+<path d="M1032 433V453H1180V657H1164" stroke="#ff9a61" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<text x="40" y="752" fill="#ff9a61" font-size="16" font-weight="700">SEPARATE AI STAGING PATH</text>
+<rect x="40" y="774" width="243" height="98" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="56" y="803" fill="#f3f5fa" font-size="19" font-weight="700">AI Security Lab</text>
+<text x="56" y="830" fill="#a3acc2" font-size="15" font-weight="400">Browser sends synthetic cases</text>
+<rect x="322" y="774" width="254" height="98" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="338" y="803" fill="#f3f5fa" font-size="19" font-weight="700">Staging tunnel</text>
+<text x="338" y="830" fill="#a3acc2" font-size="15" font-weight="400">Approved HTTPS origin</text>
+<rect x="615" y="774" width="250" height="98" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="631" y="803" fill="#f3f5fa" font-size="19" font-weight="700">Staging FastAPI adapter</text>
+<text x="631" y="830" fill="#a3acc2" font-size="15" font-weight="400">Local Ollama or policy checks</text>
+<rect x="904" y="774" width="256" height="98" rx="14" fill="#151c2e" stroke="#33405f"/>
+<text x="920" y="803" fill="#f3f5fa" font-size="19" font-weight="700">Browser verdicts</text>
+<text x="920" y="830" fill="#a3acc2" font-size="15" font-weight="400">LLM, RAG, agent, and API</text>
+<path d="M283 824L312 824" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M576 824L605 824" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M865 824L894 824" stroke="#ff9a61" stroke-width="2" fill="none" marker-end="url(#arrow)"/></g></svg>

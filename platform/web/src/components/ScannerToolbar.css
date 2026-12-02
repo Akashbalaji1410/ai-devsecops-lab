@@ -1,0 +1,22 @@
+.rw-engines .rw-engine-heading {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 16px;
+}
+
+.rw-engines .rw-engine-heading h3 {
+  margin: 0;
+}
+
+.rw-engines .rw-engine-heading .rw-connect-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.rw-engines .rw-engine-heading .rw-connect-actions button {
+  padding: 7px 11px;
+  line-height: 1.25;
+}

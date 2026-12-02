@@ -1,0 +1,8 @@
+# Install only the tools you actually execute; all are optional local worker tools.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pydantic>=2.8,<3
+bandit>=1.8,<2
+# Promptfoo CLI: install with npm; requires local Ollama phi3.
+# Trivy, Gitleaks and Cosign: install as standalone binaries.
+# ZAP: start local daemon on 127.0.0.1:8090 with an API key.

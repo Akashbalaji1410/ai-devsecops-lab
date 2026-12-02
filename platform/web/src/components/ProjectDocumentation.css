@@ -1,0 +1,56 @@
+.project-documentation {
+  scroll-margin-top: 96px;
+}
+
+.project-documentation header {
+  max-width: 740px;
+  margin-bottom: 24px;
+}
+
+.project-documentation h2 {
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.project-documentation p,
+.project-documentation li,
+.project-documentation dd,
+.project-documentation figcaption {
+  color: var(--muted, #a3acc2);
+  line-height: 1.65;
+}
+
+.project-documentation-media {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 20px;
+}
+
+.project-documentation-media figure {
+  margin: 0;
+  padding: clamp(14px, 2vw, 24px);
+  border: 1px solid var(--line, #29334c);
+  border-radius: 18px;
+  background: var(--surface, #151c2e);
+}
+
+.project-documentation-media img,
+.project-documentation-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: #0b0f19;
+}
+
+.project-documentation-media video {
+  aspect-ratio: 16 / 9;
+}
+
+.project-documentation-media figcaption {
+  margin-top: 12px;
+}
+
+.project-documentation-media a {
+  color: #ffb627;
+}

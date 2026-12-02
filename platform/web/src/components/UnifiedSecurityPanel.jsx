@@ -1,0 +1,16 @@
+import {useEffect,useState} from 'react';
+import RealScannersPanel from './RealScannersPanel.jsx';
+import RepositoryScansPanel from './RepositoryScansPanel.jsx';
+import './UnifiedSecurityPanel.css';
+const platforms=[{id:'github',label:'GitHub',start:'/api/connect/github/start'},{id:'gitlab',label:'GitLab',start:'/api/connect/gitlab/start'}];
+export default function UnifiedSecurityPanel(){
+ const [mode,setMode]=useState('real'),[connections,setConnections]=useState({});
+ useEffect(()=>{let active=true;Promise.all(platforms.map(async p=>{try{const r=await fetch('/api/connect/'+p.id+'/session',{credentials:'same-origin',cache:'no-store'});return [p.id,r.ok&&Boolean((await r.json()).connected)]}catch{return [p.id,false]}})).then(items=>{if(active)setConnections(Object.fromEntries(items))});return()=>{active=false}},[]);
+ return <section className="unified-security" aria-label="Connected repository security assessment"><div className="unified-security-shell">
+  <div className="unified-security-heading"><div><p className="unified-security-eyebrow">LIVE CONNECTED SECURITY ASSESSMENT</p><h2>Connect. Select. <span>Assess.</span></h2><p className="unified-security-description">Connect your code platform, select a repository, and run real Gitleaks, Trivy, and Bandit scans in one workspace.</p></div><span className="unified-security-label">READ-ONLY · BOUNDED SNAPSHOT</span></div>
+  <div className="unified-security-connect" aria-label="Connect your code platform"><div className="unified-security-connect-copy"><strong>Connect your platform</strong><span>Authorize repository access before choosing a scan.</span></div><div className="unified-security-providers">{platforms.map(p=><a className="unified-security-provider" href={p.start} key={p.id}><span className={connections[p.id]?'unified-security-dot connected':'unified-security-dot'} aria-hidden="true"/>{connections[p.id]?p.label+' connected':'Connect '+p.label}<span aria-hidden="true">↗</span></a>)}</div></div>
+  <div className="unified-security-tabs" role="tablist" aria-label="Security assessment mode"><button type="button" role="tab" id="unified-real-tab" aria-controls="unified-real-panel" aria-selected={mode==='real'} className={mode==='real'?'active':''} onClick={()=>setMode('real')}>Real security scanners</button><button type="button" role="tab" id="unified-checks-tab" aria-controls="unified-checks-panel" aria-selected={mode==='checks'} className={mode==='checks'?'active':''} onClick={()=>setMode('checks')}>Repository security checks</button></div>
+  <div className="unified-security-content"><div id="unified-real-panel" role="tabpanel" aria-labelledby="unified-real-tab" hidden={mode!=='real'}><RealScannersPanel/></div><div id="unified-checks-panel" role="tabpanel" aria-labelledby="unified-checks-tab" hidden={mode!=='checks'}><RepositoryScansPanel/></div></div>
+  <p className="unified-security-footnote">Actual scans require the external worker. Snapshot scans do not include Git history or container image scanning. Use synthetic, non-sensitive test repositories.</p>
+ </div></section>
+}

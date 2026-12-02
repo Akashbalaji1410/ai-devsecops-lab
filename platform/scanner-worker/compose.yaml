@@ -1,0 +1,21 @@
+services:
+  scanner-worker:
+    build: .
+    restart: unless-stopped
+    read_only: true
+    user: scanner
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 100
+    mem_limit: 768m
+    cpus: 1.0
+    ports:
+      - "127.0.0.1:8080:8080"
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=32m
+    volumes:
+      - trivy-cache:/home/scanner/.cache/trivy
+    env_file: .env
+volumes:
+  trivy-cache:
